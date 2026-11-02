@@ -1,34 +1,82 @@
 <?xml version="1.0" encoding="utf-8"?>
 <channels>
-<!-- Arabic channels mapped to epgshare01 AE1 IDs (verified against epg_ripper_AE1.xml). Generated from lamedb + bouquets. -->
+<!-- Arabic channels mapped to epgshare01 AE1 IDs. Built from lamedb: original 276 entries + auto-matched additions -->
+<!-- 2M MONDE HD -->
+<channel id="2M.Monde.ae">1:0:1:66:1:1:1e2d88:0:0:0:</channel>
+<!-- Abu Dhabi TV HD -->
+<channel id="Abu.Dhabi.HD.ae">1:0:1:1:1fa9:2be:1040000:0:0:0:</channel>
+<!-- Abu Dhabi TV HD -->
+<channel id="Abu.Dhabi.HD.ae">1:0:1:1:32:64:dca0000:0:0:0:</channel>
+<!-- AD Sport 1 HD -->
+<channel id="AD.Sports.1.HD.ae">1:0:19:5:1fa9:2be:1040000:0:0:0:</channel>
 <!-- AD Sport 1 HD -->
 <channel id="AD.Sports.1.HD.ae">1:0:1:5:32:64:dca0000:0:0:0:</channel>
 <!-- AD Sport 2 HD -->
+<channel id="AD.Sports.2.HD.ae">1:0:1:6:1fa9:2be:1040000:0:0:0:</channel>
+<!-- AD Sport 2 HD -->
 <channel id="AD.Sports.2.HD.ae">1:0:1:6:32:64:dca0000:0:0:0:</channel>
-<!-- Abu Dhabi TV HD -->
-<channel id="Abu.Dhabi.HD.ae">1:0:1:1:32:64:dca0000:0:0:0:</channel>
+<!-- Aden Almustakilla -->
+<channel id="Aden.Almustakillah.HD.ae">1:0:19:2c1:9efc:77e:dca0000:0:0:0:</channel>
 <!-- Aden Almustakilla -->
 <channel id="Aden.Almustakillah.HD.ae">1:0:1:4ba:a0f0:396:dca0000:0:0:0:</channel>
+<!-- Aden TV -->
+<channel id="Aden.TV.ae">1:0:19:51d:d:800:dca0000:0:0:0:</channel>
 <!-- Aden TV -->
 <channel id="Aden.TV.ae">1:0:1:5f0:ffdc:1:ffba318f:0:0:0:</channel>
 <!-- AL24 News -->
 <channel id="Al.24.News.ae">1:0:1:7f0:11:6e:dca0000:0:0:0:</channel>
+<!-- ALAAN TV HD -->
+<channel id="Al.Aan.TV.ae">1:0:19:4:9c68:77e:dca0000:0:0:0:</channel>
 <!-- Al Ahly HD -->
 <channel id="Al.Ahly.TV.HD.ae">1:0:19:6a:1:800:dca0000:0:0:0:</channel>
+<!-- Al Ahly SD -->
+<channel id="Al.Ahly.TV.HD.ae">1:0:1:71:1:800:dca0000:0:0:0:</channel>
 <!-- AL-Anbar -->
 <channel id="Al.Anbar.ae">1:0:1:8a9:16:800:dca0000:0:0:0:</channel>
+<!-- Alanwar TV -->
+<channel id="Al.Anwar.TV.ae">1:0:19:1676:320:5000:dca0000:0:0:0:</channel>
+<!-- Al Aoula HD -->
+<channel id="Al.Aoula.ae">1:0:19:a:2:1:ffabac:0:0:0:</channel>
+<!-- Al Aoula -->
+<channel id="Al.Aoula.ae">1:0:1:1:1:1:ffabac:0:0:0:</channel>
+<!-- Al-Aqila TV -->
+<channel id="Al.Aqila.TV.ae">1:0:19:154a:320:5000:dca0000:0:0:0:</channel>
 <!-- Al Arabiya Business -->
 <channel id="Al.Arabiya.Business.ae">1:0:19:c:3b:800:dca0000:0:0:0:</channel>
+<!-- Al Arabiya Business -->
+<channel id="Al.Arabiya.Business.ae">1:0:1:255:1f6:2be:1040000:0:0:0:</channel>
+<!-- Al Arabiya HD -->
+<channel id="Al.Arabiya.HD.ae">1:0:19:132:17f8:2be:1040000:0:0:0:</channel>
+<!-- AL Arabia HD -->
+<channel id="Al.Arabiya.HD.ae">1:0:19:2529:13ef:13e:820000:0:0:0:</channel>
+<!-- Al Arabiya -->
+<channel id="Al.Arabiya.HD.ae">1:0:1:250:1f6:2be:1040000:0:0:0:</channel>
 <!-- Al Arabiya -->
 <channel id="Al.Arabiya.HD.ae">1:0:1:3:3b:800:dca0000:0:0:0:</channel>
+<!-- Al Arabiya -->
+<channel id="Al.Arabiya.HD.ae">1:0:1:469:8:aa:5a0000:0:0:0:</channel>
+<!-- Al Arabiya -->
+<channel id="Al.Arabiya.HD.ae">1:0:1:6b:1:800:dca0000:0:0:0:</channel>
+<!-- AL Arabiya HD -->
+<channel id="Al.Arabiya.HD.ae">1:0:1:7:1f6:2be:1040000:0:0:0:</channel>
 <!-- Al Araby 2 HD -->
 <channel id="Al.Araby.2.HD.ae">1:0:19:2c2:7:800:ffba0000:0:0:0:</channel>
+<!-- AL ARABY 2HD -->
+<channel id="Al.Araby.2.HD.ae">1:0:19:5018:802:e0:1040000:0:0:0:</channel>
 <!-- AlAraby2 -->
 <channel id="Al.Araby.2.HD.ae">1:0:1:b07:1c:800:dca0000:0:0:0:</channel>
+<!-- AL ARABY TV HD -->
+<channel id="Al.Araby.HD.ae">1:0:19:5015:802:e0:1040000:0:0:0:</channel>
+<!-- AL ARABY TV -->
+<channel id="Al.Araby.HD.ae">1:0:1:1446:320:5000:dca0000:0:0:0:</channel>
 <!-- AL ARABY TV HD -->
 <channel id="Al.Araby.HD.ae">1:0:1:ed8:384:5000:ffba0000:0:0:0:</channel>
 <!-- ALASKANDRIA -->
 <channel id="Al.Askandria.5.ae">1:0:1:1ceb:4a:800:dca0000:0:0:0:</channel>
+<!-- ALASSEMA -->
+<channel id="Al.Assema.ae">1:0:1:1cf6:4a:800:dca0000:0:0:0:</channel>
+<!-- Al Assema TV -->
+<channel id="Al.Assema.ae">1:0:1:fc7:1d:6e:dca0000:0:0:0:</channel>
 <!-- AL AYAM HD -->
 <channel id="Al.Ayyam.TV.ae">1:0:19:2c:14:6e:ffba2a8c:0:0:0:</channel>
 <!-- AL DAFRA HD -->
@@ -37,6 +85,8 @@
 <channel id="Al.Dawaar.ae">1:0:1:dd:ffdc:77e:dca0000:0:0:0:</channel>
 <!-- ALDELTA -->
 <channel id="Al.Delta.6.ae">1:0:1:1cec:4a:800:dca0000:0:0:0:</channel>
+<!-- Eldjazair N1 -->
+<channel id="Al.Djazair.N°1.ae">1:0:1:7ee:11:6e:dca0000:0:0:0:</channel>
 <!-- Al-Falloja -->
 <channel id="Al.Fallujah.TV.ae">1:0:19:9a6:12c:5000:dca0000:0:0:0:</channel>
 <!-- Al Forat HD -->
@@ -53,6 +103,8 @@
 <channel id="Al.Hayat.ae">1:0:19:c88:20:800:ffba0000:0:0:0:</channel>
 <!-- Al Hiwar TV -->
 <channel id="Al.Hiwar.TV.HD.ae">1:0:19:1450:320:5000:dca0000:0:0:0:</channel>
+<!-- Alhurra HD -->
+<channel id="Al.Hurra.TV.HD.ae">1:0:1:1b9:10:6e:ffba0000:0:0:0:</channel>
 <!-- Aliman TV -->
 <channel id="Al.Iman.TV.ae">1:0:1:1b64:17:6e:ffbaac80:0:0:0:</channel>
 <!-- Iraqia Kurd -->
@@ -65,14 +117,46 @@
 <channel id="Al.Iraqiya.Turkuman.ae">1:0:1:1c25:48:1:dca3113:0:0:0:</channel>
 <!-- Al Jazeera Documentary HD -->
 <channel id="Al.Jazeera.Documentary.HD.ae">1:0:19:1f8:eac4:77e:ffba0000:0:0:0:</channel>
+<!-- Al Jazeera Documentary HD -->
+<channel id="Al.Jazeera.Documentary.HD.ae">1:0:19:2778:3f2:e0:ff0000:0:0:0:</channel>
+<!-- Al Jazeera Documentary -->
+<channel id="Al.Jazeera.Documentary.HD.ae">1:0:1:2c1:1b58:13e:820000:0:0:0:</channel>
+<!-- Al Jazeera English HD -->
+<channel id="Al.Jazeera.English.HD.ae">1:0:19:13a7:3ea:1:c00000:0:0:0:</channel>
 <!-- Al Jazeera English HD -->
 <channel id="Al.Jazeera.English.HD.ae">1:0:19:1f7:eac4:77e:ffba0000:0:0:0:</channel>
+<!-- Al Jazeera English HD -->
+<channel id="Al.Jazeera.English.HD.ae">1:0:19:2777:3f2:e0:ff0000:0:0:0:</channel>
+<!-- Al Jazeera English -->
+<channel id="Al.Jazeera.English.HD.ae">1:0:19:408:1:1:2032add:0:0:0:</channel>
+<!-- Al Jazeera English -->
+<channel id="Al.Jazeera.English.HD.ae">1:0:1:b60:14:46:e080000:0:0:0:</channel>
+<!-- AL JAZEERA CHANNEL -->
+<channel id="Al.Jazeera.HD.ae">1:0:11:4238:a929:2a:1a40000:0:0:0:</channel>
+<!-- Al Jazeera HD -->
+<channel id="Al.Jazeera.HD.ae">1:0:19:1bc4:835:2:11a0000:0:0:0:</channel>
 <!-- Al Jazeera HD -->
 <channel id="Al.Jazeera.HD.ae">1:0:19:1f5:eac4:77e:ffba0000:0:0:0:</channel>
+<!-- Al Jazeera HD -->
+<channel id="Al.Jazeera.HD.ae">1:0:19:2775:3f2:e0:ff0000:0:0:0:</channel>
+<!-- Al Jazeera HD -->
+<channel id="Al.Jazeera.HD.ae">1:0:19:641:2454:13e:820000:0:0:0:</channel>
+<!-- Al Jazeera -->
+<channel id="Al.Jazeera.HD.ae">1:0:1:43c:7:aa:5a0000:0:0:0:</channel>
+<!-- Al Jazeera -->
+<channel id="Al.Jazeera.HD.ae">1:0:1:4e86:ca8:3:eb0000:0:0:0:</channel>
+<!-- Al Jazeera -->
+<channel id="Al.Jazeera.HD.ae">1:0:1f:87:b1:39e:1860000:0:0:0:</channel>
 <!-- Al Jazeera Mubasher 2 HD -->
 <channel id="Al.Jazeera.Mobasher.2.HD.ae">1:0:19:1f9:eac4:77e:ffba0000:0:0:0:</channel>
+<!-- Al Jazeera Mubasher 2 HD -->
+<channel id="Al.Jazeera.Mobasher.2.HD.ae">1:0:19:2779:3f2:e0:ff0000:0:0:0:</channel>
 <!-- Al Jazeera Mubasher HD -->
 <channel id="Al.Jazeera.Mobasher.HD.ae">1:0:19:1f6:eac4:77e:ffba0000:0:0:0:</channel>
+<!-- Al Jazeera Mubasher HD -->
+<channel id="Al.Jazeera.Mobasher.HD.ae">1:0:19:2776:3f2:e0:ff0000:0:0:0:</channel>
+<!-- Al Jazeera Mubasher -->
+<channel id="Al.Jazeera.Mobasher.HD.ae">1:0:1:2c2:1b58:13e:820000:0:0:0:</channel>
 <!-- ALKAHERA -->
 <channel id="Al.Kahera.3.ae">1:0:1:1ce9:4a:800:dca0000:0:0:0:</channel>
 <!-- Al Kahera Wal Nas +2 -->
@@ -81,10 +165,18 @@
 <channel id="Al.Kahera.Wal.Nas.ae">1:0:1:1ea:5:800:dca0000:0:0:0:</channel>
 <!-- ALKANAL -->
 <channel id="Al.Kanal.4.ae">1:0:1:1cea:4a:800:dca0000:0:0:0:</channel>
+<!-- AlKawthar HD -->
+<channel id="Al.Kawthar.TV.ae">1:0:1:193:12d:2be:1040000:0:0:0:</channel>
+<!-- Al-Mahdi -->
+<channel id="Al.Mahdi.TV.ae">1:0:19:1464:320:5000:dca0000:0:0:0:</channel>
 <!-- Almamlaka TV -->
 <channel id="Al.Mamlaka.TV.HD.ae">1:0:19:345:8:800:ffba0000:0:0:0:</channel>
+<!-- Almamlaka TV -->
+<channel id="Al.Mamlaka.TV.HD.ae">1:0:1:2a98:442:e0:1040000:0:0:0:</channel>
 <!-- Al Mashhad -->
 <channel id="Al.Mashhad.ae">1:0:19:19da:42:800:dca0000:0:0:0:</channel>
+<!-- Al Mashhad -->
+<channel id="Al.Mashhad.ae">1:0:19:253:1f6:2be:1040000:0:0:0:</channel>
 <!-- Al Masryia HD -->
 <channel id="Al.Masriyah.ae">1:0:19:89c:16:800:dca0000:0:0:0:</channel>
 <!-- AL MAYADEEN TV -->
@@ -97,24 +189,54 @@
 <channel id="Al.Nas.ae">1:0:1:8a4:16:800:dca0000:0:0:0:</channel>
 <!-- AL Oula HD -->
 <channel id="Al.Oula.ae">1:0:19:1f6:5:800:dca0000:0:0:0:</channel>
+<!-- AL oula -->
+<channel id="Al.Oula.ae">1:0:1:1f5:5:800:dca0000:0:0:0:</channel>
 <!-- Al Qahera News -->
 <channel id="Al.Qahera.News.ae">1:0:19:69:1:800:dca0000:0:0:0:</channel>
+<!-- Al Qahera News SD -->
+<channel id="Al.Qahera.News.ae">1:0:1:66:1:800:dca0000:0:0:0:</channel>
 <!-- AlQanat 9 -->
 <channel id="Al.Qanat.9.ae">1:0:1:668:ffdc:1:ffba318f:0:0:0:</channel>
+<!-- AL QURAN AL KAREEM TV -->
+<channel id="Al.Quran.Al.Karem.ae">1:0:19:c57d:c6d5:42e:1a40000:0:0:0:</channel>
 <!-- Al Rabiaa TV -->
 <channel id="Al.Rabiaa.HD.ae">1:0:19:31:14:6e:ffba2a8c:0:0:0:</channel>
+<!-- Al Rahma TV -->
+<channel id="Al.Rahma.ae">1:0:16:5019:802:e0:1040000:0:0:0:</channel>
+<!-- ALRAHMAN -->
+<channel id="Al.Rahma.ae">1:0:1:1026:29:800:dca0000:0:0:0:</channel>
+<!-- ALRASHEED TV -->
+<channel id="Al.Rasheed.TV.HD.ae">1:0:19:1:1:1:168ab62:0:0:0:</channel>
 <!-- AL RASHEED TV HD -->
 <channel id="Al.Rasheed.TV.HD.ae">1:0:19:4:9c7c:77e:dca0000:0:0:0:</channel>
 <!-- Al Rayyan HD -->
 <channel id="Al.Rayyan.HD.ae">1:0:19:1fe:eac4:77e:ffba0000:0:0:0:</channel>
+<!-- Al Rayyan HD -->
+<channel id="Al.Rayyan.HD.ae">1:0:19:50dd:816:e0:1040000:0:0:0:</channel>
 <!-- AL Resala -->
 <channel id="Al.Resala.ae">1:0:1:83d:15:800:dca0000:0:0:0:</channel>
+<!-- AL SABAH -->
+<channel id="Al.Sabah.ae">1:0:1:454:b:800:dca0000:0:0:0:</channel>
+<!-- AL SABAH -->
+<channel id="Al.Sabah.ae">1:0:1:afb:1c:800:dca0000:0:0:0:</channel>
 <!-- ALSA3EED -->
 <channel id="Al.Saeed.7.ae">1:0:1:1ced:4a:800:dca0000:0:0:0:</channel>
 <!-- AlSaeedah -->
 <channel id="Al.Saeedah.ae">1:0:1:648:10:800:ffba0000:0:0:0:</channel>
+<!-- AL SALAM TV -->
+<channel id="Al.Salam.TV.ae">1:0:1:fc4:1d:6e:dca0000:0:0:0:</channel>
 <!-- AL Shams -->
 <channel id="Al.Shams.TV.ae">1:0:1:899:16:800:dca0000:0:0:0:</channel>
+<!-- AlShaoub TV -->
+<channel id="Al.Shaoub.TV.ae">1:0:1:64a:ffdc:1:ffba318f:0:0:0:</channel>
+<!-- El Sharq TV -->
+<channel id="Al.Sharq.TV.ae">1:0:1:596:ffdc:1:ffba318f:0:0:0:</channel>
+<!-- AL SHARQIYA NEWS HD -->
+<channel id="Al.sharqiya.News.HD.ae">1:0:1:21:14:6e:ffba2a8c:0:0:0:</channel>
+<!-- AL SHARQIYA HD -->
+<channel id="Al.Sharqiya.TV.HD.ae">1:0:19:2526:13ef:13e:820000:0:0:0:</channel>
+<!-- AL SHARQIYA HD -->
+<channel id="Al.Sharqiya.TV.HD.ae">1:0:19:716:12:800:dca0000:0:0:0:</channel>
 <!-- AL SHASHA ALWAN -->
 <channel id="Al.Shasha.Alwan.ae">1:0:1:19b4:2bc:5000:dca0000:0:0:0:</channel>
 <!-- AL SHASHA CINEMA -->
@@ -131,64 +253,170 @@
 <channel id="Al.Sumaria.TV.ae">1:0:19:5:9c7c:77e:dca0000:0:0:0:</channel>
 <!-- Althanya -->
 <channel id="Al.Thanya.ae">1:0:1:89e:16:800:dca0000:0:0:0:</channel>
+<!-- Al Waqie TV -->
+<channel id="Al.Waqie.ae">1:0:19:5017:802:e0:1040000:0:0:0:</channel>
+<!-- Alwaqie TV HD -->
+<channel id="Al.Waqie.ae">1:0:1:173e:1cea:1:1040000:0:0:0:</channel>
 <!-- ALWAQIE TV HD -->
 <channel id="Al.Waqie.ae">1:0:1:173e:1f4:5000:dca0000:0:0:0:</channel>
 <!-- Al Wathaeqya -->
 <channel id="Al.Wathaeqya.ae">1:0:19:902:17:800:ffba0000:0:0:0:</channel>
-<!-- AL SHARQIYA NEWS HD -->
-<channel id="Al.sharqiya.News.HD.ae">1:0:1:21:14:6e:ffba2a8c:0:0:0:</channel>
-<!-- AlHadath Alyoum -->
-<channel id="AlHadath.Alyoum.ae">1:0:1:458:b:800:dca0000:0:0:0:</channel>
-<!-- Sukariya drama -->
-<channel id="AlSukariya.Drama.ae">1:0:1:1f90:2bc:5000:dca0000:0:0:0:</channel>
+<!-- Al-Awhad TV -->
+<channel id="Alahad.TV.HD.ae">1:0:19:1932:1f4:5000:dca0000:0:0:0:</channel>
 <!-- AL AHAD HD -->
 <channel id="Alahad.TV.HD.ae">1:0:1:33:14:6e:ffba2a8c:0:0:0:</channel>
+<!-- Alerth-Alnbawi -->
+<channel id="Alerth.Alnabawi.ae">1:0:1:1c8e:49:800:dca0000:0:0:0:</channel>
 <!-- ALFA CINEMA -->
 <channel id="Alfa.Cinema.ae">1:0:1:f0:ffdc:77e:dca0000:0:0:0:</channel>
 <!-- ALFA DRAMA -->
 <channel id="Alfa.Drama.ae">1:0:1:ef:ffdc:77e:dca0000:0:0:0:</channel>
 <!-- ALFA HEKAYAT -->
 <channel id="Alfa.Hekayat.ae">1:0:1:e8:ffdc:77e:dca0000:0:0:0:</channel>
+<!-- Algerian 4Kids -->
+<channel id="Algerian.4kids.ae">1:0:1:7fb:11:6e:dca0000:0:0:0:</channel>
 <!-- Al Ghadeer -->
 <channel id="Alghadeer.TV.ae">1:0:1:4:14:6e:ffba2a8c:0:0:0:</channel>
+<!-- Algerie 3 -->
+<channel id="Algérie.3.HD.ae">1:0:1:2f6a:454:1:c00000:0:0:0:</channel>
+<!-- AlHadath Alyoum -->
+<channel id="AlHadath.Alyoum.ae">1:0:1:458:b:800:dca0000:0:0:0:</channel>
 <!-- ALISTIQAMA TV -->
 <channel id="Alistiqama.TV.ae">1:0:1:338:8:800:ffba0000:0:0:0:</channel>
 <!-- Alkass four HD -->
+<channel id="Alkass.Four.ae">1:0:1:5:22b:2be:1040000:0:0:0:</channel>
+<!-- Alkass four HD -->
 <channel id="Alkass.Four.ae">1:0:1:9cb:19:800:dca0000:0:0:0:</channel>
+<!-- Alkass one HD -->
+<channel id="Alkass.One.HD.ae">1:0:1:3:22b:2be:1040000:0:0:0:</channel>
 <!-- Alkass one HD -->
 <channel id="Alkass.One.HD.ae">1:0:1:9c5:19:800:dca0000:0:0:0:</channel>
 <!-- Alkass three HD -->
+<channel id="Alkass.Three.ae">1:0:1:1:22b:2be:1040000:0:0:0:</channel>
+<!-- Alkass three HD -->
 <channel id="Alkass.Three.ae">1:0:1:9c7:19:800:dca0000:0:0:0:</channel>
+<!-- Alkass two HD -->
+<channel id="Alkass.Two.HD.ae">1:0:1:4:22b:2be:1040000:0:0:0:</channel>
 <!-- Alkass two HD -->
 <channel id="Alkass.Two.HD.ae">1:0:1:9c6:19:800:dca0000:0:0:0:</channel>
 <!-- Alking Drama TV -->
 <channel id="Alking.Drama.TV.ae">1:0:1:19c8:2bc:5000:dca0000:0:0:0:</channel>
 <!-- AL-MUSTAKILA -->
 <channel id="Almustakillah.TV.ae">1:0:1:4b5:a0f0:396:dca0000:0:0:0:</channel>
+<!-- ALS3YDA MADEEH -->
+<channel id="Als3yda.Madeeh.ae">1:0:1:ec:ffdc:77e:dca0000:0:0:0:</channel>
+<!-- Al-Shaaer TV -->
+<channel id="Alshaaer.TV.ae">1:0:19:1694:320:5000:dca0000:0:0:0:</channel>
+<!-- Sukariya drama -->
+<channel id="AlSukariya.Drama.ae">1:0:1:1f90:2bc:5000:dca0000:0:0:0:</channel>
+<!-- Al Taghier -->
+<channel id="Altaghier.TV.HD.ae">1:0:19:502d:802:e0:1040000:0:0:0:</channel>
+<!-- Al TALEAA HD -->
+<channel id="Altaleaa.TV.ae">1:0:19:2cb:9efc:77e:dca0000:0:0:0:</channel>
+<!-- Al Thaqafeya -->
+<channel id="AlThaqafeya.HD.ae">1:0:19:68:d098:77e:ffbab048:0:0:0:</channel>
+<!-- AlThaqafeya HD -->
+<channel id="AlThaqafeya.HD.ae">1:0:19:d:1f7:2be:1040000:0:0:0:</channel>
 <!-- Amman TV -->
 <channel id="Amman.TV.HD.ae">1:0:19:320:8:800:ffba0000:0:0:0:</channel>
 <!-- Anewz -->
+<channel id="Anewz.ae">1:0:19:7a4d:410:1:c00000:0:0:0:</channel>
+<!-- ANEWZ -->
+<channel id="Anewz.ae">1:0:1:14:1:ffff:1cc2b7f:0:0:0:</channel>
+<!-- Anewz -->
+<channel id="Anewz.ae">1:0:1:15:0:0:1c22b56:0:0:0:</channel>
+<!-- Anewz -->
+<channel id="Anewz.ae">1:0:1:15:0:0:1cc2b57:0:0:0:</channel>
+<!-- Anewz -->
 <channel id="Anewz.ae">1:0:1:6f:3:ffff:dca2cb9:0:0:0:</channel>
+<!-- ARYEN TV -->
+<channel id="Aryen.TV.ae">1:0:19:12:1f4:3e8:2120000:0:0:0:</channel>
+<!-- Aryen TV -->
+<channel id="Aryen.TV.ae">1:0:1:3fb:320:800:ffbaac5a:0:0:0:</channel>
+<!-- Asharq Discovery HD -->
+<channel id="Asharq.Discovery.HD.ae">1:0:19:67:13f7:2be:1040000:0:0:0:</channel>
 <!-- Asharq Discovery HD -->
 <channel id="Asharq.Discovery.HD.ae">1:0:19:67:d098:77e:ffba0000:0:0:0:</channel>
+<!-- Asharq Discovery -->
+<channel id="Asharq.Discovery.HD.ae">1:0:1:13:9c68:77e:dca0000:0:0:0:</channel>
+<!-- Asharq Documentary HD -->
+<channel id="Asharq.Documentary.HD.ae">1:0:19:66:13f7:2be:1040000:0:0:0:</channel>
 <!-- Asharq Documentary HD -->
 <channel id="Asharq.Documentary.HD.ae">1:0:19:66:d098:77e:ffba0000:0:0:0:</channel>
+<!-- Asharq Documentary -->
+<channel id="Asharq.Documentary.HD.ae">1:0:1:12:9c68:77e:dca0000:0:0:0:</channel>
+<!-- Asharq News Channel HD -->
+<channel id="Asharq.News.HD.ae">1:0:19:252f:13ef:13e:820000:0:0:0:</channel>
+<!-- Asharq News Channel HD -->
+<channel id="Asharq.News.HD.ae">1:0:19:65:13f7:2be:1040000:0:0:0:</channel>
 <!-- Asharq News Channel HD -->
 <channel id="Asharq.News.HD.ae">1:0:19:65:d098:77e:ffba0000:0:0:0:</channel>
+<!-- Asharq News Channel -->
+<channel id="Asharq.News.HD.ae">1:0:1:11:9c68:77e:dca0000:0:0:0:</channel>
+<!-- Asharq News -->
+<channel id="Asharq.News.HD.ae">1:0:1:459:9:aa:5a0000:0:0:0:</channel>
+<!-- Atfal Mawaheb -->
+<channel id="Atfal.&amp;.Mawaheb.ae">1:0:1:161:c9:800:dca0000:0:0:0:</channel>
+<!-- Atfal and Mawahib TV -->
+<channel id="Atfal.&amp;.Mawaheb.ae">1:0:1:2:12d:2be:1040000:0:0:0:</channel>
+<!-- Atfal Mawaheb TV -->
+<channel id="Atfal.&amp;.Mawaheb.ae">1:0:1:b:1cea:1:1040000:0:0:0:</channel>
 <!-- AVA TV -->
 <channel id="Ava.TV.ae">1:0:1:3e9:320:800:ffbaac5a:0:0:0:</channel>
 <!-- Awdeh HD -->
+<channel id="Awdeh.HD.ae">1:0:1:d20:1a:1a:1040000:0:0:0:</channel>
+<!-- Awdeh HD -->
 <channel id="Awdeh.HD.ae">1:0:1:d20:384:5000:ffba0000:0:0:0:</channel>
+<!-- Awdeh -->
+<channel id="Awdeh.HD.ae">1:0:1:d2a:1a:1a:1040000:0:0:0:</channel>
 <!-- Azhari -->
 <channel id="Azhari.TV.ae">1:0:1:203:5:800:dca0000:0:0:0:</channel>
-<!-- BBC Arabic -->
-<channel id="BBC.Arabic.ae">1:0:1:c83:20:800:ffba0000:0:0:0:</channel>
+<!-- B4U PLUS -->
+<channel id="B4U.Plus.ae">1:0:1:8:9c68:77e:dca0000:0:0:0:</channel>
+<!-- Bahia TV -->
+<channel id="Bahia.TV.ae">1:0:1:7e8:11:6e:dca0000:0:0:0:</channel>
+<!-- Bahrain International HD -->
+<channel id="Bahrain.International.ae">1:0:19:2:202:2be:1040000:0:0:0:</channel>
 <!-- Bahrain International -->
 <channel id="Bahrain.International.ae">1:0:1:1d65:4b:800:dca0000:0:0:0:</channel>
+<!-- Bahrain TV HD -->
+<channel id="Bahrain.TV.HD.ae">1:0:19:1:202:2be:1040000:0:0:0:</channel>
 <!-- Bahrain TV HD -->
 <channel id="Bahrain.TV.HD.ae">1:0:19:1d63:4b:800:dca0000:0:0:0:</channel>
 <!-- Baynounah TV -->
 <channel id="Baynounah.TV.HD.ae">1:0:1:a:32:64:dca0000:0:0:0:</channel>
+<!-- Baywatch -->
+<channel id="Baywatch.ae">1:0:1:1fe:9e34:77e:dca0000:0:0:0:</channel>
+<!-- BBC Arabic HD -->
+<channel id="BBC.Arabic.ae">1:0:19:1e:1fd:2be:1040000:0:0:0:</channel>
+<!-- BBC Arabic -->
+<channel id="BBC.Arabic.ae">1:0:1:17:1fd:2be:1040000:0:0:0:</channel>
+<!-- BBC Arabic -->
+<channel id="BBC.Arabic.ae">1:0:1:c83:20:800:ffba0000:0:0:0:</channel>
+<!-- BBC WORLD NEWS HD -->
+<channel id="BBC.World.News.ae">1:0:11:426b:78b5:2a:1a40000:0:0:0:</channel>
+<!-- BBC WORLD NEWS -->
+<channel id="BBC.World.News.ae">1:0:19:772:9:42:1a40000:0:0:0:</channel>
+<!-- BBC WORLD NEWS -->
+<channel id="BBC.World.News.ae">1:0:1:6a:a:1:d7a317b:0:0:0:</channel>
+<!-- beIN SPORTS -->
+<channel id="beIN.Sports.HD.ae">1:0:19:4fc1:7f8:e0:1040000:0:0:0:</channel>
+<!-- beIN SPORTS -->
+<channel id="beIN.Sports.HD.ae">1:0:19:83a:c8:77e:dc00000:0:0:0:</channel>
+<!-- beIN SPORTS -->
+<channel id="beIN.Sports.HD.ae">1:0:19:83a:c8:77e:dca0000:0:0:0:</channel>
+<!-- beIN SPORTS -->
+<channel id="beIN.Sports.HD.ae">1:0:1:1:1:ffff:1e2ad0:0:0:0:</channel>
+<!-- beIN SPORTS -->
+<channel id="beIN.Sports.HD.ae">1:0:1:1:1:ffff:1e2ada:0:0:0:</channel>
+<!-- beIN SPORTS HD -->
+<channel id="beIN.Sports.HD.ae">1:0:1:90e:190:77e:dca0000:0:0:0:</channel>
+<!-- beIN SPORTS NEWS -->
+<channel id="beIN.Sports.News.ae">1:0:19:219f:1f7c:e0:1040000:0:0:0:</channel>
+<!-- beIN SPORTS NEWS -->
+<channel id="beIN.Sports.News.ae">1:0:19:89a:12c:77e:dc00000:0:0:0:</channel>
+<!-- beIN SPORTS NEWS -->
+<channel id="beIN.Sports.News.ae">1:0:19:96b:1f4:77e:dca0000:0:0:0:</channel>
 <!-- Beirut Aflam -->
 <channel id="Beirut.Aflam.ae">1:0:1:1982:2bc:5000:dca0000:0:0:0:</channel>
 <!-- Beirut Alyoom -->
@@ -197,28 +425,62 @@
 <channel id="Beirut.Cinema.ae">1:0:1:1996:2bc:5000:dca0000:0:0:0:</channel>
 <!-- Beirut Drama -->
 <channel id="Beirut.Drama.ae">1:0:1:19aa:2bc:5000:dca0000:0:0:0:</channel>
+<!-- BELQEES HD -->
+<channel id="Belqees.TV.ae">1:0:1:2c3:9efc:77e:dca0000:0:0:0:</channel>
 <!-- BIN OTHAIMEEN -->
 <channel id="Bin.Othaimeen.ae">1:0:1:1c89:49:800:dca0000:0:0:0:</channel>
+<!-- CSAT -->
+<channel id="C.Sat.ae">1:0:1:1717:1d:6e:dca0000:0:0:0:</channel>
+<!-- Cairo Plus Alyoum -->
+<channel id="Cairo.Plus.Alyom.ae">1:0:1:1fc2:2bc:5000:dca0000:0:0:0:</channel>
+<!-- Cairo Plus Cinema -->
+<channel id="Cairo.Plus.Cinema.ae">1:0:1:19f0:2bc:5000:dca0000:0:0:0:</channel>
+<!-- CANAL ALGERIE -->
+<channel id="Canal.Algerie.ae">1:0:1:2:0:0:d1b2fc6:0:0:0:</channel>
+<!-- Canal algerie HD -->
+<channel id="Canal.Algerie.ae">1:0:1:2:1:0:dca2da0:0:0:0:</channel>
+<!-- CANAL ALGERIE -->
+<channel id="Canal.Algerie.ae">1:0:1:2:1:ffff:ff243182:0:0:0:</channel>
+<!-- Canal Algerie -->
+<channel id="Canal.Algerie.ae">1:0:1:2f69:454:1:c00000:0:0:0:</channel>
+<!-- CBC HD -->
+<channel id="CBC.ae">1:0:19:1327:31:800:dca0000:0:0:0:</channel>
 <!-- CBC Drama -->
 <channel id="CBC.Drama.ae">1:0:1:70d:12:800:dca0000:0:0:0:</channel>
 <!-- CBC Sofra -->
 <channel id="CBC.Sofra.ae">1:0:1:70c:12:800:dca0000:0:0:0:</channel>
-<!-- CBC HD -->
-<channel id="CBC.ae">1:0:19:1327:31:800:dca0000:0:0:0:</channel>
-<!-- CGTN-Arabic -->
-<channel id="CGTN.Arabic.ae">1:0:1:51e:d:800:dca0000:0:0:0:</channel>
+<!-- CGTN HD -->
+<channel id="CGTN.ae">1:0:11:4273:78b5:2a:1a40000:0:0:0:</channel>
+<!-- CGTN HD -->
+<channel id="CGTN.ae">1:0:19:207:14:46:e080000:0:0:0:</channel>
+<!-- CGTN HD -->
+<channel id="CGTN.ae">1:0:19:516:d:800:dca0000:0:0:0:</channel>
 <!-- CGTN -->
-<channel id="CGTN.ae">1:0:1:516:d:800:dca0000:0:0:0:</channel>
+<channel id="CGTN.ae">1:0:1:368:3c28:13e:820000:0:0:0:</channel>
+<!-- CGTN -->
+<channel id="CGTN.ae">1:0:1:6aa:3138:13e:820000:0:0:0:</channel>
+<!-- CGTN-Arabic HD -->
+<channel id="CGTN.Arabic.ae">1:0:19:51e:d:800:dca0000:0:0:0:</channel>
+<!-- CGTN-ARABIC HD -->
+<channel id="CGTN.Arabic.ae">1:0:19:b:1f9:2be:1040000:0:0:0:</channel>
 <!-- CHADA TV -->
 <channel id="Chada.TV.ae">1:0:1:8:9c7c:77e:dca0000:0:0:0:</channel>
 <!-- Cima -->
 <channel id="Cima.ae">1:0:1:2bd:7:800:ffba0000:0:0:0:</channel>
-<!-- dmc drama -->
-<channel id="DMC.Drama.ae">1:0:1:1329:31:800:dca0000:0:0:0:</channel>
+<!-- CNBC ARABIYA -->
+<channel id="CNBC.Arabiya.ae">1:0:19:1c95:49:800:dca0000:0:0:0:</channel>
+<!-- CNBC Arabiya -->
+<channel id="CNBC.Arabiya.ae">1:0:19:3:1ff:2be:1040000:0:0:0:</channel>
+<!-- CNN International -->
+<channel id="CNN.International.ae">1:0:16:1ee3:19:46:e080000:0:0:0:</channel>
+<!-- CNN INTERNATIONAL -->
+<channel id="CNN.International.ae">1:0:19:6af:7:42:1a40000:0:0:0:</channel>
 <!-- dmc HD -->
 <channel id="DMC.ae">1:0:19:1325:31:800:dca0000:0:0:0:</channel>
-<!-- DW Arabia HD -->
-<channel id="DW.Arabia.HD.ae">1:0:19:a98:1:2a:ffba0000:0:0:0:</channel>
+<!-- dmc -->
+<channel id="DMC.ae">1:0:1:1326:31:800:dca0000:0:0:0:</channel>
+<!-- dmc drama -->
+<channel id="DMC.Drama.ae">1:0:1:1329:31:800:dca0000:0:0:0:</channel>
 <!-- Dolly Alyoom -->
 <channel id="Dolly.Alyoom.ae">1:0:1:1ba8:2bc:5000:dca0000:0:0:0:</channel>
 <!-- Dolly cinema -->
@@ -229,20 +491,48 @@
 <channel id="Dolly.Mosalsalat.ae">1:0:1:1b94:2bc:5000:dca0000:0:0:0:</channel>
 <!-- Dolly movies -->
 <channel id="Dolly.Movies.ae">1:0:1:1fa4:2bc:5000:dca0000:0:0:0:</channel>
+<!-- Dubai TV HD -->
+<channel id="Dubai.ae">1:0:19:1:1fc:2be:1040000:0:0:0:</channel>
+<!-- Dubai TV HD -->
+<channel id="Dubai.ae">1:0:19:1:d1c4:77e:dca0000:0:0:0:</channel>
+<!-- DUBAI RACING 1 HD -->
+<channel id="Dubai.Racing.1.ae">1:0:19:7:1fc:2be:1040000:0:0:0:</channel>
 <!-- DUBAI RACING 1 HD -->
 <channel id="Dubai.Racing.1.ae">1:0:19:7:d1c4:77e:dca0000:0:0:0:</channel>
+<!-- DUBAI RACING 2 HD -->
+<channel id="Dubai.Racing.2.ae">1:0:19:8:1fc:2be:1040000:0:0:0:</channel>
+<!-- DUBAI RACING 2 HD -->
+<channel id="Dubai.Racing.2.ae">1:0:19:8:d1c4:77e:dca0000:0:0:0:</channel>
+<!-- DUBAI SPORTS 1 HD -->
+<channel id="Dubai.Sports.1.ae">1:0:19:5:1fc:2be:1040000:0:0:0:</channel>
 <!-- DUBAI SPORTS 1 HD -->
 <channel id="Dubai.Sports.1.ae">1:0:19:5:d1c4:77e:dca0000:0:0:0:</channel>
 <!-- DUBAI SPORTS 2 HD -->
+<channel id="Dubai.Sports.2.ae">1:0:19:6:1fc:2be:1040000:0:0:0:</channel>
+<!-- DUBAI SPORTS 2 HD -->
 <channel id="Dubai.Sports.2.ae">1:0:19:6:d1c4:77e:dca0000:0:0:0:</channel>
-<!-- Dubai TV HD -->
-<channel id="Dubai.ae">1:0:19:1:d1c4:77e:dca0000:0:0:0:</channel>
-<!-- Elfadjer drama Dz -->
-<channel id="EL.FadjrDrama.DZ.HD.ae">1:0:1:f00:384:5000:ffba0000:0:0:0:</channel>
+<!-- DW Arabia HD -->
+<channel id="DW.Arabia.HD.ae">1:0:19:7d2:1ff:2be:1040000:0:0:0:</channel>
+<!-- DW Arabia HD -->
+<channel id="DW.Arabia.HD.ae">1:0:19:a98:1:2a:ffba0000:0:0:0:</channel>
 <!-- Echorouk News -->
 <channel id="Echorouk.News.ae">1:0:1:7e5:11:6e:dca0000:0:0:0:</channel>
+<!-- Echorouk News -->
+<channel id="Echorouk.News.ae">1:0:1:7e5:1:4dd:d1b0000:0:0:0:</channel>
+<!-- Echorouk TV -->
+<channel id="Echorouk.TV.HD.ae">1:0:1:7e6:11:6e:dca0000:0:0:0:</channel>
+<!-- Echorouk TV -->
+<channel id="Echorouk.TV.HD.ae">1:0:1:7e6:1:4dd:d1b0000:0:0:0:</channel>
 <!-- Egyptian TV HD -->
 <channel id="Egyptian.TV.HD.ae">1:0:19:451:b:800:dca0000:0:0:0:</channel>
+<!-- Al Ekhbaria HD -->
+<channel id="Ekhbaria.ae">1:0:1:a2c:1a:2be:1040000:0:0:0:</channel>
+<!-- Al Ekhbaria -->
+<channel id="Ekhbaria.ae">1:0:1:a2c:1a:2be:1310000:0:0:0:</channel>
+<!-- Al Ekhbaria -->
+<channel id="Ekhbaria.ae">1:0:1:a2c:1a:2be:dca0000:0:0:0:</channel>
+<!-- Elfadjer drama Dz -->
+<channel id="EL.FadjrDrama.DZ.HD.ae">1:0:1:f00:384:5000:ffba0000:0:0:0:</channel>
 <!-- ELMEHWAR-HD -->
 <channel id="El.Mehwar.HD.ae">1:0:19:1c8c:49:800:dca0000:0:0:0:</channel>
 <!-- El Omda Al yom -->
@@ -255,22 +545,56 @@
 <channel id="Elzaeem.Drama.ae">1:0:1:1f86:2bc:5000:dca0000:0:0:0:</channel>
 <!-- Al Emarat TV HD -->
 <channel id="Emarat.HD.ae">1:0:1:2:32:64:dca0000:0:0:0:</channel>
+<!-- ALJADEED TV HD -->
+<channel id="en:.Al.Jadeed.ae">1:0:1:18:1:2be:1040000:0:0:0:</channel>
+<!-- AljadeedTv -->
+<channel id="en:.Al.Jadeed.ae">1:0:1:1:1:1:131ada0:0:0:0:</channel>
+<!-- LBC SAT -->
+<channel id="en:.LBC.Sat.ae">1:0:1:83c:15:800:dca0000:0:0:0:</channel>
+<!-- Rotana Comedy HD -->
+<channel id="en:.Rotana.Comedy.ae">1:0:19:5142:820:e0:1040000:0:0:0:</channel>
+<!-- Rotana Comedy HD -->
+<channel id="en:.Rotana.Comedy.ae">1:0:19:5142:820:e0:1042c56:0:0:0:</channel>
+<!-- Extra Live SD -->
+<channel id="Extra.live.ae">1:0:1:132a:31:800:dca0000:0:0:0:</channel>
 <!-- Extra News HD -->
 <channel id="Extra.News.HD.ae">1:0:19:8fd:17:800:ffba0000:0:0:0:</channel>
+<!-- Extra News -->
+<channel id="Extra.News.HD.ae">1:0:1:70e:12:800:dca0000:0:0:0:</channel>
 <!-- Falastini.tv -->
 <channel id="Falastini.TV.ae">1:0:1:1630:320:5000:dca0000:0:0:0:</channel>
+<!-- FOX Movies TV -->
+<channel id="Fox.Movies.ae">1:0:16:19fa:2bc:5000:dca0000:0:0:0:</channel>
+<!-- France 24 HD (in Arabic) -->
+<channel id="France.24.Arabic.ae">1:0:19:131:1fe:2be:1040000:0:0:0:</channel>
+<!-- France 24 (in arabic) -->
+<channel id="France.24.Arabic.ae">1:0:1:16:1fd:2be:1040000:0:0:0:</channel>
 <!-- France 24 (in Arabic) -->
 <channel id="France.24.Arabic.ae">1:0:1:1734:1f4:5000:dca0000:0:0:0:</channel>
+<!-- France 24 HD (in English) -->
+<channel id="France.24.English.ae">1:0:19:130:1fe:2be:1040000:0:0:0:</channel>
 <!-- Fujairah TV HD -->
 <channel id="Fujairah.HD.ae">1:0:19:19d4:42:800:dca0000:0:0:0:</channel>
+<!-- Hawa Baghdad -->
+<channel id="Hawa.Baghdad.ae">1:0:16:8b6:12c:5000:dca0000:0:0:0:</channel>
 <!-- HodHod TV -->
 <channel id="HodHod.TV.ae">1:0:1:132:c23:6e:dca0000:0:0:0:</channel>
 <!-- Hogan TV -->
 <channel id="Hogan.TV.ae">1:0:1:db:ffdc:77e:dca0000:0:0:0:</channel>
+<!-- HOME TV -->
+<channel id="Home.TV.ae">1:0:1:114e:2af8:13e:820000:0:0:0:</channel>
+<!-- HOME TV -->
+<channel id="Home.TV.ae">1:0:1:140d:5dc:13e:820000:0:0:0:</channel>
 <!-- Home TV -->
 <channel id="Home.TV.ae">1:0:1:cf:ffdc:77e:dca0000:0:0:0:</channel>
 <!-- INEWS TV HD -->
 <channel id="I.News.HD.ae">1:0:19:1ae:10:6e:ffba0000:0:0:0:</channel>
+<!-- I Film Arabic -->
+<channel id="iFilm.Arabic.ae">1:0:1:64b:10:800:ffba0000:0:0:0:</channel>
+<!-- IFilm Arabic -->
+<channel id="iFilm.Arabic.ae">1:0:1:73c:12d:2be:1040000:0:0:0:</channel>
+<!-- IMAM HUSSEIN TV 2 -->
+<channel id="Imam.Hussein.TV.2.ae">1:0:1:faa:1d:6e:dca0000:0:0:0:</channel>
 <!-- IRAQ 24 -->
 <channel id="Iraq.24.HD.ae">1:0:19:6:9c7c:77e:dca0000:0:0:0:</channel>
 <!-- Iraq Future -->
@@ -279,78 +603,188 @@
 <channel id="Iraq.Now.ae">1:0:1:2e2:7:800:ffba0000:0:0:0:</channel>
 <!-- Iraqia Syriac HD -->
 <channel id="Iraqia.Syriac.ae">1:0:1:1c34:48:1:dca3113:0:0:0:</channel>
+<!-- JORDAN SAMA -->
+<channel id="Jordan.sama.ae">1:0:1:101f:29:800:dca0000:0:0:0:</channel>
 <!-- Jordan Sport HD -->
 <channel id="Jordan.Sport.HD.ae">1:0:19:2ca:7:800:ffba0000:0:0:0:</channel>
 <!-- Jordan HD -->
 <channel id="Jordan.TV.HD.ae">1:0:19:340:8:800:ffba0000:0:0:0:</channel>
-<!-- JORDAN SAMA -->
-<channel id="Jordan.sama.ae">1:0:1:101f:29:800:dca0000:0:0:0:</channel>
-<!-- KSA SPORTS 3 -->
-<channel id="KSA.Sports.3.HD.ae">1:0:1:15e5:1a:2be:dca0000:0:0:0:</channel>
-<!-- KSA SPORTS 1 -->
-<channel id="KSA.sports.1.ae">1:0:1:15e3:1a:2be:dca0000:0:0:0:</channel>
-<!-- KSA SPORTS 2 -->
-<channel id="KSA.sports.2.HD.ae">1:0:1:15e4:1a:2be:dca0000:0:0:0:</channel>
+<!-- Jordan TV HD -->
+<channel id="Jordan.TV.HD.ae">1:0:19:70a:1fa:2be:1040000:0:0:0:</channel>
+<!-- Kaifa -->
+<channel id="Kaifa.TV.ae">1:0:1:1c91:49:800:dca0000:0:0:0:</channel>
 <!-- Karameesh TV -->
 <channel id="Karameesh.ae">1:0:1:4b1:a0f0:396:dca0000:0:0:0:</channel>
+<!-- Karbala TV -->
+<channel id="Karbala.TV.HD.ae">1:0:19:1:1:539:1680000:0:0:0:</channel>
+<!-- KBS WORLD -->
+<channel id="KBS.World.ae">1:0:1:1325:33f4:13e:820000:0:0:0:</channel>
+<!-- KBS WORLD -->
+<channel id="KBS.World.ae">1:0:1:e:9c68:77e:dca0000:0:0:0:</channel>
+<!-- Kidsy -->
+<channel id="Kidsy.TV.ae">1:0:16:12f2:1f4:5000:dca0000:0:0:0:</channel>
 <!-- Kirkuk TV HD -->
 <channel id="Kirkuk.TV.ae">1:0:19:1784:190:5000:dca0000:0:0:0:</channel>
 <!-- Koogi -->
 <channel id="Koogi.TV.ae">1:0:1:1a:8:ffff:dca2b58:0:0:0:</channel>
+<!-- KSA SPORT1 HD -->
+<channel id="KSA.sports.1.ae">1:0:1:15e3:1a:2be:1040000:0:0:0:</channel>
+<!-- KSA SPORTS 1 -->
+<channel id="KSA.sports.1.ae">1:0:1:15e3:1a:2be:dca0000:0:0:0:</channel>
+<!-- KSA SPORTS 1 -->
+<channel id="KSA.sports.1.ae">1:0:1:a2b:1a:2be:1310000:0:0:0:</channel>
+<!-- KSA SPORT2 HD -->
+<channel id="KSA.sports.2.HD.ae">1:0:1:15e4:1a:2be:1040000:0:0:0:</channel>
+<!-- KSA SPORTS 2 -->
+<channel id="KSA.sports.2.HD.ae">1:0:1:15e4:1a:2be:dca0000:0:0:0:</channel>
+<!-- KSA SPORTS 2 -->
+<channel id="KSA.sports.2.HD.ae">1:0:1:a2a:1a:2be:1310000:0:0:0:</channel>
+<!-- KSA SPORTS 3 -->
+<channel id="KSA.Sports.3.HD.ae">1:0:1:15e4:1a:2be:1310000:0:0:0:</channel>
+<!-- KSA SPORTS 3 HD -->
+<channel id="KSA.Sports.3.HD.ae">1:0:1:15e5:1a:2be:1040000:0:0:0:</channel>
+<!-- KSA SPORTS 3 -->
+<channel id="KSA.Sports.3.HD.ae">1:0:1:15e5:1a:2be:dca0000:0:0:0:</channel>
+<!-- Kurdistan TV HD -->
+<channel id="Kurdistan.TV.ae">1:0:19:1:1000:2000:46ad97:0:0:0:</channel>
 <!-- KURDISTAN TV -->
 <channel id="Kurdistan.TV.ae">1:0:1:3ef:320:800:ffbaac5a:0:0:0:</channel>
-<!-- Kurdsat News -->
-<channel id="Kurdsat.News.HD.ae">1:0:1:1e:c3b4:77e:dca0000:0:0:0:</channel>
 <!-- Kurdsat HD -->
 <channel id="Kurdsat.ae">1:0:1:1d:c3b4:77e:dca0000:0:0:0:</channel>
+<!-- Kurdsat News -->
+<channel id="Kurdsat.News.HD.ae">1:0:1:1e:c3b4:77e:dca0000:0:0:0:</channel>
+<!-- Kuwait Sports -->
+<channel id="Kuwait.Sport.HD.ae">1:0:19:450:7594:77e:1040000:0:0:0:</channel>
 <!-- Kuwait Sports -->
 <channel id="Kuwait.Sport.HD.ae">1:0:19:450:7594:77e:dca0000:0:0:0:</channel>
 <!-- Kuwait TV 1 -->
+<channel id="Kuwait.TV.1.HD.ae">1:0:19:44d:7594:77e:1040000:0:0:0:</channel>
+<!-- Kuwait TV 1 -->
 <channel id="Kuwait.TV.1.HD.ae">1:0:19:44d:7594:77e:dca0000:0:0:0:</channel>
 <!-- Kuwait TV 2 -->
+<channel id="Kuwait.TV.2.HD.ae">1:0:19:44f:7594:77e:1040000:0:0:0:</channel>
+<!-- Kuwait TV 2 -->
 <channel id="Kuwait.TV.2.HD.ae">1:0:19:44f:7594:77e:dca0000:0:0:0:</channel>
+<!-- Kuwait Sport Plus -->
+<channel id="Kuwait.TV.Sport.Plus.HD.ae">1:0:19:451:7594:77e:1040000:0:0:0:</channel>
 <!-- Kuwai Sport plus -->
 <channel id="Kuwait.TV.Sport.Plus.HD.ae">1:0:19:451:7594:77e:dca0000:0:0:0:</channel>
+<!-- LBC HD -->
+<channel id="LBC.ae">1:0:19:5147:820:e0:1040000:0:0:0:</channel>
+<!-- LBC HD -->
+<channel id="LBC.ae">1:0:19:5147:820:e0:1042c56:0:0:0:</channel>
 <!-- Libya Al Hedaya TV -->
 <channel id="Libya.Al.Hedaya.ae">1:0:1:8ff:17:800:ffba0000:0:0:0:</channel>
 <!-- LIBYA ALHADATH HD -->
 <channel id="Libya.Alhadath.HD.ae">1:0:19:b05:1c:800:dca0000:0:0:0:</channel>
+<!-- Libya Al Rasmia -->
+<channel id="Libya.Alrasmia.Channel.ae">1:0:1:518:2:2be:1040000:0:0:0:</channel>
+<!-- Libya Al Rasmia -->
+<channel id="Libya.Alrasmia.Channel.ae">1:0:1:518:2:2be:104b048:0:0:0:</channel>
 <!-- Libya Alrasmia -->
 <channel id="Libya.Alrasmia.Channel.ae">1:0:1:518:d:800:dca0000:0:0:0:</channel>
+<!-- LIBYA IFTA TV -->
+<channel id="Libya.Ifta.TV.ae">1:0:16:1c8f:49:800:dca0000:0:0:0:</channel>
 <!-- Libya Sport 2 HD -->
 <channel id="Libya.Sport.2.HD.ae">1:0:19:8fe:17:800:ffba0000:0:0:0:</channel>
+<!-- Libya Sport 2 HD -->
+<channel id="Libya.Sport.2.HD.ae">1:0:1:1:1:ffff:d7ad97:0:0:0:</channel>
+<!-- Libya Sport 2 HD -->
+<channel id="Libya.Sport.2.HD.ae">1:0:1:8fe:2:2be:1040000:0:0:0:</channel>
+<!-- Libya Sport 2 HD -->
+<channel id="Libya.Sport.2.HD.ae">1:0:1:8fe:2:2be:104b048:0:0:0:</channel>
 <!-- Lualua TV -->
 <channel id="LuaLua.TV.HD.ae">1:0:16:164:c9:800:dca0000:0:0:0:</channel>
+<!-- M classic -->
+<channel id="M.Classic.ae">1:0:1:1b58:2bc:5000:dca0000:0:0:0:</channel>
+<!-- Madrastna 2 -->
+<channel id="Madrasetna.2.ae">1:0:1:1cf1:4a:800:dca0000:0:0:0:</channel>
+<!-- Majd Kids TV HD -->
+<channel id="Majid.Kids.TV.HD.ae">1:0:1:3:1fa9:2be:1040000:0:0:0:</channel>
+<!-- Majd Kids TV HD -->
+<channel id="Majid.Kids.TV.HD.ae">1:0:1:3:32:64:dca0000:0:0:0:</channel>
+<!-- Makkah TV -->
+<channel id="Makkah.TV.ae">1:0:1:23a:1f6:2be:1040000:0:0:0:</channel>
+<!-- MANU CHAT -->
+<channel id="Manu.Chat.ae">1:0:1:fad:1d:6e:dca0000:0:0:0:</channel>
+<!-- Marina TV HD -->
+<channel id="Marina.HD.ae">1:0:16:164e:320:5000:dca0000:0:0:0:</channel>
+<!-- MarjaeyatTV 2 HD -->
+<channel id="MarjaeyatTV.2.HD.ae">1:0:19:1482:320:5000:dca0000:0:0:0:</channel>
+<!-- Maspero Zaman -->
+<channel id="Maspero.Zaman.ae">1:0:1:267:6:800:dca0000:0:0:0:</channel>
+<!-- Mazzika -->
+<channel id="Mazzika.ae">1:0:1:645:10:800:ffba0000:0:0:0:</channel>
+<!-- MBC1 HD -->
+<channel id="MBC.1.ae">1:0:19:12d:17f8:2be:1040000:0:0:0:</channel>
+<!-- MBC1 -->
+<channel id="MBC.1.ae">1:0:1:1:1bc0:2be:1040000:0:0:0:</channel>
 <!-- MBC 1 -->
 <channel id="MBC.1.ae">1:0:1:4:3b:800:dca0000:0:0:0:</channel>
+<!-- MBC 1 SD -->
+<channel id="MBC.1.ae">1:0:1:a:1bc0:2be:1040000:0:0:0:</channel>
+<!-- MBC2 HD -->
+<channel id="MBC.2.ae">1:0:19:12e:17f8:2be:1040000:0:0:0:</channel>
+<!-- MBC2 -->
+<channel id="MBC.2.ae">1:0:1:6:1bc0:2be:1040000:0:0:0:</channel>
 <!-- MBC 2 -->
 <channel id="MBC.2.ae">1:0:1:6a:d28c:77e:dca0000:0:0:0:</channel>
 <!-- MBC 2 -->
 <channel id="MBC.2.ae">1:0:1:9:3b:800:dca0000:0:0:0:</channel>
+<!-- MBC3 HD -->
+<channel id="MBC.3.ae">1:0:19:135:17f8:2be:1040000:0:0:0:</channel>
+<!-- MBC3 -->
+<channel id="MBC.3.ae">1:0:1:9:1bc0:2be:1040000:0:0:0:</channel>
 <!-- MBC 3 -->
 <channel id="MBC.3.ae">1:0:1:b:3b:800:dca0000:0:0:0:</channel>
+<!-- MBC4 HD -->
+<channel id="MBC.4.ae">1:0:19:12f:17f8:2be:1040000:0:0:0:</channel>
+<!-- MBC4 -->
+<channel id="MBC.4.ae">1:0:1:2:1bc0:2be:1040000:0:0:0:</channel>
 <!-- MBC 4 -->
 <channel id="MBC.4.ae">1:0:1:5:3b:800:dca0000:0:0:0:</channel>
+<!-- MBC Action HD -->
+<channel id="MBC.Action.ae">1:0:19:130:17f8:2be:1040000:0:0:0:</channel>
+<!-- MBC Action -->
+<channel id="MBC.Action.ae">1:0:1:7:1bc0:2be:1040000:0:0:0:</channel>
 <!-- MBC Action -->
 <channel id="MBC.Action.ae">1:0:1:a:3b:800:dca0000:0:0:0:</channel>
+<!-- MBC Bollywood HD -->
+<channel id="MBC.Bollywood.ae">1:0:19:137:17f8:2be:1040000:0:0:0:</channel>
+<!-- MBC Bollywood -->
+<channel id="MBC.Bollywood.ae">1:0:1:5:1bc0:2be:1040000:0:0:0:</channel>
 <!-- MBC Bollywood -->
 <channel id="MBC.Bollywood.ae">1:0:1:8:3b:800:dca0000:0:0:0:</channel>
+<!-- MBC Drama HD -->
+<channel id="MBC.Drama.ae">1:0:19:133:17f8:2be:1040000:0:0:0:</channel>
+<!-- MBC Drama -->
+<channel id="MBC.Drama.ae">1:0:1:3:1bc0:2be:1040000:0:0:0:</channel>
 <!-- MBC Drama -->
 <channel id="MBC.Drama.ae">1:0:1:6:3b:800:dca0000:0:0:0:</channel>
 <!-- MBC IRAQ HD -->
 <channel id="MBC.Iraq.HD.ae">1:0:19:2:9c7c:77e:dca0000:0:0:0:</channel>
+<!-- MBC IRAQ HD -->
+<channel id="MBC.Iraq.HD.ae">1:0:19:69:d28c:77e:dca0000:0:0:0:</channel>
+<!-- MBC IRAQ HD -->
+<channel id="MBC.Iraq.HD.ae">1:0:19:c:1f7:2be:1040000:0:0:0:</channel>
+<!-- MBC IRAQ -->
+<channel id="MBC.Iraq.HD.ae">1:0:1:3:1f7:2be:1040000:0:0:0:</channel>
+<!-- MBC IRAQ -->
+<channel id="MBC.Iraq.HD.ae">1:0:1:6b:d28c:77e:dca0000:0:0:0:</channel>
 <!-- MBC MASR 2 HD -->
 <channel id="MBC.Masr.2.HD.ae">1:0:19:66:d28c:77e:dca0000:0:0:0:</channel>
+<!-- MBC Masr 2 -->
+<channel id="MBC.Masr.2.HD.ae">1:0:1:452:b:800:dca0000:0:0:0:</channel>
+<!-- MBC MASR 2 -->
+<channel id="MBC.Masr.2.HD.ae">1:0:1:6c:d28c:77e:dca0000:0:0:0:</channel>
 <!-- MBC MASR DRAMA HD -->
 <channel id="MBC.Masr.Drama.HD.ae">1:0:19:67:d28c:77e:dca0000:0:0:0:</channel>
+<!-- MBC Masr HD -->
+<channel id="MBC.Masr.HD.ae">1:0:19:14:3b:800:dca0000:0:0:0:</channel>
 <!-- MBC MASR HD -->
 <channel id="MBC.Masr.HD.ae">1:0:19:65:d28c:77e:dca0000:0:0:0:</channel>
-<!-- MBC Masr HD -->
-<channel id="MBC.Masr.HD.ae">1:0:1:14:3b:800:dca0000:0:0:0:</channel>
-<!-- Majd Kids TV HD -->
-<channel id="Majid.Kids.TV.HD.ae">1:0:1:3:32:64:dca0000:0:0:0:</channel>
-<!-- Maspero Zaman -->
-<channel id="Maspero.Zaman.ae">1:0:1:267:6:800:dca0000:0:0:0:</channel>
+<!-- MBC MASR -->
+<channel id="MBC.Masr.HD.ae">1:0:1:51a:d:800:dca0000:0:0:0:</channel>
 <!-- Mekameleen TV -->
 <channel id="Mekameleen.ae">1:0:1:5aa:ffdc:1:ffba318f:0:0:0:</channel>
 <!-- Misr Al Zera3eya -->
@@ -359,18 +793,28 @@
 <channel id="Misr.AlBalad.ae">1:0:1:12:8:ffff:dca2b58:0:0:0:</channel>
 <!-- Misr Quran Kareem -->
 <channel id="Misr.Quran.Kareem.ae">1:0:1:d1:2:800:dca0000:0:0:0:</channel>
-<!-- Mix One -->
-<channel id="Mix.One.ae">1:0:1:276:6:800:dca0000:0:0:0:</channel>
 <!-- Mix -->
 <channel id="Mix.ae">1:0:1:711:12:800:dca0000:0:0:0:</channel>
 <!-- Mix Bel Araby -->
 <channel id="Mix.bel.Araby.TV.ae">1:0:1:453:b:800:dca0000:0:0:0:</channel>
 <!-- Mix Bel Araby -->
 <channel id="Mix.bel.Araby.TV.ae">1:0:1:afc:1c:800:dca0000:0:0:0:</channel>
-<!-- NRT 2 HD -->
-<channel id="NRT.2.HD.ae">1:0:1:21:c3b4:77e:dca0000:0:0:0:</channel>
-<!-- NRT HD -->
-<channel id="NRT.HD.ae">1:0:1:14:c3b4:77e:dca0000:0:0:0:</channel>
+<!-- Mix One -->
+<channel id="Mix.One.ae">1:0:1:276:6:800:dca0000:0:0:0:</channel>
+<!-- MUSAWA HD -->
+<channel id="Musawa.HD.ae">1:0:1:492:1a:1a:1040000:0:0:0:</channel>
+<!-- MUSAWA -->
+<channel id="Musawa.HD.ae">1:0:1:ba4:1a:1a:1040000:0:0:0:</channel>
+<!-- MUSIC IRAQ -->
+<channel id="Music.Iraq.ae">1:0:1:fb6:1d:6e:dca0000:0:0:0:</channel>
+<!-- NEW LIBYA -->
+<channel id="New.Libya.ae">1:0:19:17b6:190:5000:dca0000:0:0:0:</channel>
+<!-- NHK WORLD-JAPAN -->
+<channel id="NHK.World.Japan.ae">1:0:19:215:384:13e:820000:0:0:0:</channel>
+<!-- NHK WORLD-JPN -->
+<channel id="NHK.World.Japan.ae">1:0:19:451:1:42:1a40000:0:0:0:</channel>
+<!-- NHK World Japan -->
+<channel id="NHK.World.Japan.ae">1:0:1:17a9:2f:36:ce40000:0:0:0:</channel>
 <!-- Nile Cinema -->
 <channel id="Nile.Cinema.ae">1:0:1:266:6:800:dca0000:0:0:0:</channel>
 <!-- Nile Comedy -->
@@ -385,14 +829,34 @@
 <channel id="Nile.Life.ae">1:0:1:25d:6:800:dca0000:0:0:0:</channel>
 <!-- Nile News HD -->
 <channel id="Nile.News.ae">1:0:19:264:6:800:dca0000:0:0:0:</channel>
+<!-- Nile News -->
+<channel id="Nile.News.ae">1:0:1:25b:6:800:dca0000:0:0:0:</channel>
 <!-- Nile Sport -->
 <channel id="Nile.Sport.ae">1:0:1:25f:6:800:dca0000:0:0:0:</channel>
 <!-- Nile TV -->
 <channel id="Nile.TV.ae">1:0:1:89d:16:800:dca0000:0:0:0:</channel>
 <!-- Nogoum FM TV -->
 <channel id="Nogoum.FM.TV.ae">1:0:1:650:10:800:ffba0000:0:0:0:</channel>
+<!-- Noursat -->
+<channel id="Noursat.TV.ae">1:0:1:1:1:ffff:1e3170:0:0:0:</channel>
+<!-- NRT 2 HD -->
+<channel id="NRT.2.HD.ae">1:0:1:21:c3b4:77e:dca0000:0:0:0:</channel>
+<!-- NRT4 -->
+<channel id="NRT.4.ae">1:0:1:c:c3b4:77e:dca0000:0:0:0:</channel>
+<!-- NRT HD -->
+<channel id="NRT.HD.ae">1:0:1:14:c3b4:77e:dca0000:0:0:0:</channel>
 <!-- Oman TV Culture HD -->
 <channel id="Oman.TV.Culture.HD.ae">1:0:1:4b4:c:800:dca0000:0:0:0:</channel>
+<!-- OMAN TV Culture HD -->
+<channel id="Oman.TV.Culture.HD.ae">1:0:1:5a:22c:2be:1040000:0:0:0:</channel>
+<!-- Oman TV Live HD -->
+<channel id="Oman.TV.HD.ae">1:0:1:4b3:c:800:dca0000:0:0:0:</channel>
+<!-- OMAN TV Live HD -->
+<channel id="Oman.TV.HD.ae">1:0:1:50:22c:2be:1040000:0:0:0:</channel>
+<!-- OMAN TV -->
+<channel id="Oman.TV.HD.ae">1:0:1:c:1cea:1:1040000:0:0:0:</channel>
+<!-- OMAN TV Sport HD -->
+<channel id="Oman.TV.Sport.HD.ae">1:0:1:46:22c:2be:1040000:0:0:0:</channel>
 <!-- Oman TV Sport HD -->
 <channel id="Oman.TV.Sport.HD.ae">1:0:1:4b2:c:800:dca0000:0:0:0:</channel>
 <!-- ON Drama -->
@@ -403,14 +867,40 @@
 <channel id="One.Drama.ae">1:0:1:1fe0:2bc:5000:dca0000:0:0:0:</channel>
 <!-- One Movies -->
 <channel id="One.Movies.ae">1:0:1:19d2:2bc:5000:dca0000:0:0:0:</channel>
+<!-- One HD -->
+<channel id="One.Tv.ae">1:0:1:16:1:2be:1040000:0:0:0:</channel>
+<!-- One Channel HD -->
+<channel id="One.Tv.ae">1:0:1:1bc5:17d4:13e:820000:0:0:0:</channel>
+<!-- ONE TV -->
+<channel id="One.Tv.ae">1:0:1:7e7:11:6e:dca0000:0:0:0:</channel>
+<!-- ON E -->
+<channel id="One.Tv.ae">1:0:1:ce:2:800:dca0000:0:0:0:</channel>
 <!-- Oyoun AlWatan -->
 <channel id="Oyoun.Al.Watan.TV.ae">1:0:1:106b:29:800:dca0000:0:0:0:</channel>
+<!-- Palestine EDU -->
+<channel id="Palestine.Edu.HD.ae">1:0:1:4b0:1a:1a:1040000:0:0:0:</channel>
 <!-- Palestine HD -->
 <channel id="Palestine.HD.ae">1:0:19:18a6:190:5000:dca0000:0:0:0:</channel>
+<!-- Palestine -->
+<channel id="Palestine.HD.ae">1:0:1:44f:b:800:dca0000:0:0:0:</channel>
+<!-- Palestine HD -->
+<channel id="Palestine.HD.ae">1:0:1:488:1a:1a:1040000:0:0:0:</channel>
+<!-- Palestine Live HD -->
+<channel id="Palestine.HD.ae">1:0:1:49c:1a:1a:1040000:0:0:0:</channel>
+<!-- Palestine Live -->
+<channel id="Palestine.HD.ae">1:0:1:d02:1a:1a:1040000:0:0:0:</channel>
+<!-- Palestine -->
+<channel id="Palestine.HD.ae">1:0:1:d16:1a:1a:1040000:0:0:0:</channel>
 <!-- Palestine Live HD -->
 <channel id="Palestine.Live.HD.ae">1:0:19:18ba:190:5000:dca0000:0:0:0:</channel>
 <!-- Palestine News HD -->
 <channel id="Palestine.News.ae">1:0:1:18c4:190:5000:dca0000:0:0:0:</channel>
+<!-- Palestine News HD -->
+<channel id="Palestine.News.ae">1:0:1:4a6:1a:1a:1040000:0:0:0:</channel>
+<!-- Palestine News -->
+<channel id="Palestine.News.ae">1:0:1:bae:1a:1a:1040000:0:0:0:</channel>
+<!-- Palestine Sport -->
+<channel id="Palestine.Sport.ae">1:0:1:d66:1a:1a:1040000:0:0:0:</channel>
 <!-- Palestine Sport -->
 <channel id="Palestine.Sport.ae">1:0:1:d66:384:5000:ffba0000:0:0:0:</channel>
 <!-- Panorama Drama 2 -->
@@ -423,74 +913,170 @@
 <channel id="Panorama.Food.ae">1:0:1:8a2:16:800:dca0000:0:0:0:</channel>
 <!-- PAYAM TV HD -->
 <channel id="Payam.TV.ae">1:0:1:3f4:320:800:ffbaac5a:0:0:0:</channel>
+<!-- PLAY AFLAM -->
+<channel id="Play.Aflam.ae">1:0:1:f3c:384:5000:ffba0000:0:0:0:</channel>
+<!-- PLAY CINEMA -->
+<channel id="Play.Cinema.ae">1:0:1:f46:384:5000:ffba0000:0:0:0:</channel>
+<!-- PLAY DRAMA -->
+<channel id="Play.Drama.ae">1:0:1:f50:384:5000:ffba0000:0:0:0:</channel>
+<!-- PLAY HEKAYAT -->
+<channel id="Play.Hekayat.ae">1:0:1:f5a:384:5000:ffba0000:0:0:0:</channel>
+<!-- PLAY TODAY -->
+<channel id="Play.Today.ae">1:0:1:f64:384:5000:ffba0000:0:0:0:</channel>
+<!-- PRESS TV -->
+<channel id="Press.TV.HD.ae">1:0:1:131:12c:e26:1040000:0:0:0:</channel>
 <!-- Qatar 2 -->
 <channel id="Qatar.2.HD.ae">1:0:19:2:1:1:dcaaa52:0:0:0:</channel>
+<!-- Qatar 2 -->
+<channel id="Qatar.2.HD.ae">1:0:1:2:3:1:1040000:0:0:0:</channel>
+<!-- Qatar TV Quran -->
+<channel id="Qatar.R.Quran.ae">1:0:1:3:3:1:1040000:0:0:0:</channel>
 <!-- Qatar TV HD -->
 <channel id="Qatar.TV.HD.ae">1:0:19:4:1:1:dcaaa52:0:0:0:</channel>
-<!-- RT ARABIC HD -->
-<channel id="RT.Arabic.HD.ae">1:0:1:33b:8:800:ffba0000:0:0:0:</channel>
+<!-- Qatar TV HD -->
+<channel id="Qatar.TV.HD.ae">1:0:1:4:3:1:1040000:0:0:0:</channel>
+<!-- Radio Jeunesse -->
+<channel id="Radio.Jeunesse.ae">1:0:1:84:1a:88:1040000:0:0:0:</channel>
+<!-- Rojava HD -->
+<channel id="Rojava.TV.HD.ae">1:0:1:1:1:ffff:212b187:0:0:0:</channel>
 <!-- Rojava HD -->
 <channel id="Rojava.TV.HD.ae">1:0:1:268:1d:6e:dca0000:0:0:0:</channel>
 <!-- Rotana Cinema EGY HD -->
 <channel id="Rotana.Cinema.Egypt.ae">1:0:19:83e:15:800:dca0000:0:0:0:</channel>
+<!-- Rotana Cinema EGY -->
+<channel id="Rotana.Cinema.Egypt.ae">1:0:1:83a:15:800:dca0000:0:0:0:</channel>
+<!-- Rotana Cinema HD -->
+<channel id="Rotana.Cinema.KSA.ae">1:0:19:5141:820:e0:1040000:0:0:0:</channel>
+<!-- Rotana Cinema HD -->
+<channel id="Rotana.Cinema.KSA.ae">1:0:19:5141:820:e0:1042c56:0:0:0:</channel>
 <!-- Rotana Cinema KSA -->
 <channel id="Rotana.Cinema.KSA.ae">1:0:1:83b:15:800:dca0000:0:0:0:</channel>
+<!-- Rotana Classic HD -->
+<channel id="Rotana.Classic.ae">1:0:19:5143:820:e0:1040000:0:0:0:</channel>
+<!-- Rotana Classic HD -->
+<channel id="Rotana.Classic.ae">1:0:19:5143:820:e0:1042c56:0:0:0:</channel>
 <!-- Rotana Classic -->
 <channel id="Rotana.Classic.ae">1:0:1:838:15:800:dca0000:0:0:0:</channel>
+<!-- Rotana Clip HD -->
+<channel id="Rotana.Clip.ae">1:0:19:5149:820:e0:1040000:0:0:0:</channel>
+<!-- Rotana Clip HD -->
+<channel id="Rotana.Clip.ae">1:0:19:5149:820:e0:1042c56:0:0:0:</channel>
 <!-- Rotana Clip -->
 <channel id="Rotana.Clip.ae">1:0:1:836:15:800:dca0000:0:0:0:</channel>
+<!-- Rotana Drama HD -->
+<channel id="Rotana.Drama.ae">1:0:19:5145:820:e0:1040000:0:0:0:</channel>
+<!-- Rotana Drama HD -->
+<channel id="Rotana.Drama.ae">1:0:19:5145:820:e0:1042c56:0:0:0:</channel>
 <!-- Rotana Drama -->
 <channel id="Rotana.Drama.ae">1:0:1:839:15:800:dca0000:0:0:0:</channel>
-<!-- Rotana Khalijia -->
-<channel id="Rotana.Khalijia.ae">1:0:1:837:15:800:dca0000:0:0:0:</channel>
+<!-- Rotana Khalijeah HD -->
+<channel id="Rotana.Khalijia.ae">1:0:19:5144:820:e0:1040000:0:0:0:</channel>
+<!-- Rotana Khalijeah HD -->
+<channel id="Rotana.Khalijia.ae">1:0:19:5144:820:e0:1042c56:0:0:0:</channel>
 <!-- Rotana Khalijia -->
 <channel id="Rotana.Khalijia.ae">1:0:19:837:15:800:dca0000:0:0:0:</channel>
+<!-- Rotana Music HD -->
+<channel id="Rotana.Music.ae">1:0:19:5146:820:e0:1040000:0:0:0:</channel>
+<!-- Rotana Music HD -->
+<channel id="Rotana.Music.ae">1:0:19:5146:820:e0:1042c56:0:0:0:</channel>
 <!-- Rotana Music -->
 <channel id="Rotana.Music.ae">1:0:1:835:15:800:dca0000:0:0:0:</channel>
+<!-- ROYA TV -->
+<channel id="Roya.TV.HD.ae">1:0:19:50e2:816:e0:1040000:0:0:0:</channel>
+<!-- RT ARABIC HD -->
+<channel id="RT.Arabic.HD.ae">1:0:1:1:66:1:d840000:0:0:0:</channel>
+<!-- RT ARABIC HD -->
+<channel id="RT.Arabic.HD.ae">1:0:1:33b:8:800:ffba0000:0:0:0:</channel>
+<!-- RT Arabic HD -->
+<channel id="RT.Arabic.HD.ae">1:0:1:6a7:12d:2be:1040000:0:0:0:</channel>
+<!-- RT Arabic -->
+<channel id="RT.Arabic.HD.ae">1:0:1:733:1fa:2be:1040000:0:0:0:</channel>
+<!-- Rudaw TV -->
+<channel id="Rûdaw.TV.HD.ae">1:0:19:3:1f4:3e8:2120000:0:0:0:</channel>
+<!-- RUDAW TV -->
+<channel id="Rûdaw.TV.HD.ae">1:0:19:3e8:1:1:168ad9e:0:0:0:</channel>
 <!-- RUDAW -->
 <channel id="Rûdaw.TV.HD.ae">1:0:1:67c:ffdc:1:ffba318f:0:0:0:</channel>
-<!-- SBC -->
-<channel id="SBC.HD.ae">1:0:1:a2b:1a:2be:dca0000:0:0:0:</channel>
-<!-- SBC HD -->
-<channel id="SBC.HD.ae">1:0:1:a2b:1a:2be:ffba0000:0:0:0:</channel>
 <!-- Sada El Balad 2 -->
 <channel id="Sada.El.Balad.2.ae">1:0:1:45b:b:800:dca0000:0:0:0:</channel>
 <!-- Sada El Balad -->
 <channel id="Sada.El.Balad.ae">1:0:1:45a:b:800:dca0000:0:0:0:</channel>
+<!-- Sahar Kurdi -->
+<channel id="Sahar.Kurdi.ae">1:0:16:517:d:800:dca0000:0:0:0:</channel>
+<!-- SALAM -->
+<channel id="Salam.HD.ae">1:0:19:14aa:320:5000:dca0000:0:0:0:</channel>
+<!-- Salam TV -->
+<channel id="Salam.HD.ae">1:0:1:501a:802:e0:1040000:0:0:0:</channel>
+<!-- SAMA DUBAI HD -->
+<channel id="Sama.Dubai.ae">1:0:19:2:1fc:2be:1040000:0:0:0:</channel>
 <!-- SAMA DUBAI HD -->
 <channel id="Sama.Dubai.ae">1:0:19:2:d1c4:77e:dca0000:0:0:0:</channel>
 <!-- Samira TV -->
 <channel id="Samira.HD.ae">1:0:1:7f7:11:6e:dca0000:0:0:0:</channel>
+<!-- SAUDI TV HD -->
+<channel id="Saudi.HD.ae">1:0:1:a29:1a:2be:1040000:0:0:0:</channel>
+<!-- Saudi TV -->
+<channel id="Saudi.HD.ae">1:0:1:a29:1a:2be:1310000:0:0:0:</channel>
 <!-- Saudi TV -->
 <channel id="Saudi.HD.ae">1:0:1:a29:1a:2be:dca0000:0:0:0:</channel>
-<!-- SAUDI CH For Quran HD -->
-<channel id="Saudi.Quran.TV.HD.ae">1:0:1:15e1:1a:2be:ffba0000:0:0:0:</channel>
 <!-- Saudi CH For Quran -->
 <channel id="Saudi.Quran.TV.HD.ae">1:0:1:15e1:1a:2be:dca0000:0:0:0:</channel>
-<!-- SAUDI CH For Sunnah HD -->
-<channel id="Saudi.Sunna.TV.HD.ae">1:0:1:15e2:1a:2be:ffba0000:0:0:0:</channel>
+<!-- SAUDI CH For Quran HD -->
+<channel id="Saudi.Quran.TV.HD.ae">1:0:1:15e1:1a:2be:ffba0000:0:0:0:</channel>
 <!-- Saudi CH For Sunnah -->
 <channel id="Saudi.Sunna.TV.HD.ae">1:0:1:15e2:1a:2be:dca0000:0:0:0:</channel>
+<!-- SAUDI CH For Sunnah HD -->
+<channel id="Saudi.Sunna.TV.HD.ae">1:0:1:15e2:1a:2be:ffba0000:0:0:0:</channel>
+<!-- SAUDI SUNNAH -->
+<channel id="Saudi.Sunna.TV.HD.ae">1:0:1:c739:7789:42e:1a40000:0:0:0:</channel>
+<!-- Saudia alaan tv -->
+<channel id="Saudia.Alaan.TV.ae">1:0:1:15e5:1a:2be:1310000:0:0:0:</channel>
+<!-- Saudia Alaan TV HD -->
+<channel id="Saudia.Alaan.TV.ae">1:0:1:a2d:1a:2be:1040000:0:0:0:</channel>
 <!-- Saudia Alaan TV -->
 <channel id="Saudia.Alaan.TV.ae">1:0:1:a2d:1a:2be:dca0000:0:0:0:</channel>
+<!-- SBC -->
+<channel id="SBC.HD.ae">1:0:1:15e3:1a:2be:1310000:0:0:0:</channel>
+<!-- SBC HD -->
+<channel id="SBC.HD.ae">1:0:1:a2b:1a:2be:1040000:0:0:0:</channel>
+<!-- SBC -->
+<channel id="SBC.HD.ae">1:0:1:a2b:1a:2be:dca0000:0:0:0:</channel>
+<!-- SBC HD -->
+<channel id="SBC.HD.ae">1:0:1:a2b:1a:2be:ffba0000:0:0:0:</channel>
 <!-- Sharjah HD -->
 <channel id="Sharjah.HD.ae">1:0:19:1:208:2be:dca0000:0:0:0:</channel>
+<!-- SHARJAH TV -->
+<channel id="Sharjah.HD.ae">1:0:1:1:1f7:2be:1040000:0:0:0:</channel>
 <!-- Sharjah Quran TV -->
 <channel id="Sharjah.Quran.TV.ae">1:0:19:8:208:2be:dca0000:0:0:0:</channel>
 <!-- Sharjah Sport HD -->
 <channel id="Sharjah.Sports.HD.ae">1:0:19:6:208:2be:dca0000:0:0:0:</channel>
 <!-- Sharqiya from Kalba HD -->
 <channel id="Sharqiya.from.Kalba.HD.ae">1:0:19:3:208:2be:dca0000:0:0:0:</channel>
+<!-- SHARQIYA from Kalba -->
+<channel id="Sharqiya.from.Kalba.HD.ae">1:0:1:6:1f7:2be:1040000:0:0:0:</channel>
 <!-- Sheba TV -->
 <channel id="Sheba.TV.ae">1:0:1:5e6:ffdc:1:ffba318f:0:0:0:</channel>
 <!-- SHEHAB TV HD -->
 <channel id="Shehab.TV.HD.ae">1:0:19:160:c9:800:dca0000:0:0:0:</channel>
 <!-- Sky News Arabia -->
+<channel id="Sky.News.Arabia.HD.ae">1:0:16:19:1fd:2be:1040000:0:0:0:</channel>
+<!-- Sky News Arabia HD -->
+<channel id="Sky.News.Arabia.HD.ae">1:0:19:1a:1fd:2be:1040000:0:0:0:</channel>
+<!-- Sky News Arabia -->
+<channel id="Sky.News.Arabia.HD.ae">1:0:19:252c:13ef:13e:820000:0:0:0:</channel>
+<!-- Sky News Arabia -->
 <channel id="Sky.News.Arabia.HD.ae">1:0:19:7d5:14:800:ffba0000:0:0:0:</channel>
 <!-- Sky News Arabia HD -->
 <channel id="Sky.News.Arabia.HD.ae">1:0:19:7df:14:800:ffba0000:0:0:0:</channel>
+<!-- SkyNewsArabia -->
+<channel id="Sky.News.Arabia.HD.ae">1:0:1:1ddd:7e4:2:11a0000:0:0:0:</channel>
+<!-- Sudan HD -->
+<channel id="Sudan.TV.ae">1:0:19:1c96:49:800:dca0000:0:0:0:</channel>
 <!-- Sudan TV -->
 <channel id="Sudan.TV.ae">1:0:1:67:1:800:dca0000:0:0:0:</channel>
+<!-- Sudan TV -->
+<channel id="Sudan.TV.ae">1:0:1:7da:2:2be:1040000:0:0:0:</channel>
 <!-- Sukariya cinema -->
 <channel id="Sukariya.Cinema.ae">1:0:1:1950:2bc:5000:dca0000:0:0:0:</channel>
 <!-- Al Sukariya Classic -->
@@ -501,24 +1087,88 @@
 <channel id="Sukariya.Zaman.ae">1:0:1:1964:2bc:5000:dca0000:0:0:0:</channel>
 <!-- SYRIA TV HD -->
 <channel id="Syria.TV.HD.ae">1:0:19:19a:10:6e:ffba0000:0:0:0:</channel>
+<!-- SYRIA TV -->
+<channel id="Syria.TV.HD.ae">1:0:19:5016:802:e0:1040000:0:0:0:</channel>
 <!-- Syria TV -->
 <channel id="Syria.TV.HD.ae">1:0:1:145a:320:5000:dca0000:0:0:0:</channel>
 <!-- Syria TV -->
 <channel id="Syria.TV.HD.ae">1:0:1:b08:1c:800:dca0000:0:0:0:</channel>
-<!-- TRT Arabi HD -->
-<channel id="TRT.Arabiya.ae">1:0:1:31f:10:6e:ffba0000:0:0:0:</channel>
-<!-- tv5monde -->
-<channel id="TV5.Monde.ae">1:0:1:641:10:800:ffba0000:0:0:0:</channel>
+<!-- TAHA -->
+<channel id="Taha.ae">1:0:1:262:c21:6e:dca0000:0:0:0:</channel>
+<!-- TAYBA TV -->
+<channel id="Tayba.TV.ae">1:0:16:5027:802:e0:1040000:0:0:0:</channel>
 <!-- TEBA -->
 <channel id="Teba.8.ae">1:0:1:1cee:4a:800:dca0000:0:0:0:</channel>
 <!-- TeN TV -->
 <channel id="Ten.ae">1:0:1:259:6:800:dca0000:0:0:0:</channel>
+<!-- TRT ARABI HD -->
+<channel id="TRT.Arabiya.ae">1:0:19:17:3d:2a:1a40000:0:0:0:</channel>
+<!-- TRT Arabi HD -->
+<channel id="TRT.Arabiya.ae">1:0:1:135:1fe:2be:1040000:0:0:0:</channel>
+<!-- TRT ARABI -->
+<channel id="TRT.Arabiya.ae">1:0:1:17:1:ffff:1a4acf3:0:0:0:</channel>
+<!-- TRT Arabi -->
+<channel id="TRT.Arabiya.ae">1:0:1:18:208:2be:1040000:0:0:0:</channel>
+<!-- TRT ARABI -->
+<channel id="TRT.Arabiya.ae">1:0:1:18:3d:2a:1a40000:0:0:0:</channel>
+<!-- TRT Arabi HD -->
+<channel id="TRT.Arabiya.ae">1:0:1:31f:10:6e:ffba0000:0:0:0:</channel>
+<!-- TRT KURDI HD -->
+<channel id="TRT.Kurdî.ae">1:0:19:2971:7919:42e:1a40000:0:0:0:</channel>
+<!-- TRT KURDI -->
+<channel id="TRT.Kurdî.ae">1:0:1:1a:3d:2a:1a40000:0:0:0:</channel>
+<!-- TRT World HD -->
+<channel id="TRT.World.ae">1:0:19:1bc2:835:2:11a0000:0:0:0:</channel>
+<!-- TRT WORLD HD -->
+<channel id="TRT.World.ae">1:0:19:296d:1:42e:1a40000:0:0:0:</channel>
+<!-- TRT WORLD HD -->
+<channel id="TRT.World.ae">1:0:19:296d:7919:42e:1a40000:0:0:0:</channel>
+<!-- TRT WORLD HD -->
+<channel id="TRT.World.ae">1:0:1:134:1fe:2be:1040000:0:0:0:</channel>
+<!-- TRT WORLD HD -->
+<channel id="TRT.World.ae">1:0:1:1b06:3fe:1:c00000:0:0:0:</channel>
+<!-- TRT World -->
+<channel id="TRT.World.ae">1:0:1:212:17:3:13305c:0:0:0:</channel>
+<!-- TRT WORLD -->
+<channel id="TRT.World.ae">1:0:1:296d:1:ffff:1a4acf3:0:0:0:</channel>
+<!-- TRT World -->
+<channel id="TRT.World.ae">1:0:1:d323:836:2:11a0000:0:0:0:</channel>
 <!-- Tunisia Nat1 HD -->
 <channel id="Tunisia.Nat.1.ae">1:0:19:1f47:12:6e:dca0000:0:0:0:</channel>
+<!-- Tunisia Nat 1 -->
+<channel id="Tunisia.Nat.1.ae">1:0:1:b:1137:21ac:1040000:0:0:0:</channel>
+<!-- Tunisia Nat 2 -->
+<channel id="Tunisia.Nat.2.ae">1:0:1:c:1137:21ac:1040000:0:0:0:</channel>
+<!-- TIVI5MONDE HD -->
+<channel id="TV5.Monde.ae">1:0:19:12c:1fe:2be:1040000:0:0:0:</channel>
+<!-- TV5 MONDE -->
+<channel id="TV5.Monde.ae">1:0:19:22c6:434:1:c00000:0:0:0:</channel>
+<!-- TIVI5MONDE HD -->
+<channel id="TV5.Monde.ae">1:0:19:407:519:2:e080000:0:0:0:</channel>
+<!-- TiVi5MONDE -->
+<channel id="TV5.Monde.ae">1:0:1:3:1f9:2be:1040000:0:0:0:</channel>
+<!-- tv5monde -->
+<channel id="TV5.Monde.ae">1:0:1:641:10:800:ffba0000:0:0:0:</channel>
+<!-- TV5 Monde -->
+<channel id="TV5.Monde.ae">1:0:1:80:e:3:130000:0:0:0:</channel>
+<!-- TV5 Monde -->
+<channel id="TV5.Monde.ae">1:0:1:9d0:27:36:ce40000:0:0:0:</channel>
+<!-- TV5 Monde -->
+<channel id="TV5.Monde.ae">1:0:1:e7:11:1c:1860000:0:0:0:</channel>
+<!-- TV5 Monde -->
+<channel id="TV5.Monde.ae">1:0:1:f46:27:36:ce40000:0:0:0:</channel>
+<!-- TV5 Monde -->
+<channel id="TV5.Monde.ae">1:0:1f:f5:b2:39e:1860000:0:0:0:</channel>
+<!-- Turkmeneli HD -->
+<channel id="Türkmeneli.TV.HD.ae">1:0:1:1:1:ffff:1a4aee9:0:0:0:</channel>
 <!-- UTV Iraq HD -->
 <channel id="UTV.Iraq.ae">1:0:1:3ea:320:800:ffbaac5a:0:0:0:</channel>
+<!-- Voice of Palestine HD -->
+<channel id="Voice.Of.Palestine.ae">1:0:19:18e2:1a:1a:1040000:0:0:0:</channel>
 <!-- WATAN TV -->
 <channel id="Watan.TV.ae">1:0:1:604:ffdc:1:ffba318f:0:0:0:</channel>
+<!-- wedo Big Stories -->
+<channel id="Wedotv.Big.Stories.ae">1:0:19:106:2c24:13e:820000:0:0:0:</channel>
 <!-- West Elbalad Zaman -->
 <channel id="West.Elbalad.Zaman.ae">1:0:1:1978:2bc:5000:dca0000:0:0:0:</channel>
 <!-- Yemen Documentary -->
@@ -527,30 +1177,36 @@
 <channel id="Yemen.Education.ae">1:0:1:5b4:ffdc:1:ffba318f:0:0:0:</channel>
 <!-- YEMEN SHABAB HD -->
 <channel id="Yemen.Shabab.ae">1:0:19:19b:10:6e:ffba0000:0:0:0:</channel>
-<!-- Yemen TV -->
-<channel id="Yemen.TV.ae">1:0:1:5d2:ffdc:1:ffba318f:0:0:0:</channel>
 <!-- Yemen Today TV -->
 <channel id="Yemen.Today.TV.ae">1:0:1:5dc:ffdc:1:ffba318f:0:0:0:</channel>
+<!-- Yemen Today -->
+<channel id="Yemen.Today.TV.ae">1:0:1:6f:1:800:dca0000:0:0:0:</channel>
+<!-- Yemen -->
+<channel id="Yemen.TV.ae">1:0:19:68:1:800:dca0000:0:0:0:</channel>
+<!-- Yemen TV -->
+<channel id="Yemen.TV.ae">1:0:1:5d2:ffdc:1:ffba318f:0:0:0:</channel>
+<!-- Yemen TV -->
+<channel id="Yemen.TV.ae">1:0:1:70d:1fa:2be:1040000:0:0:0:</channel>
+<!-- ZAD TV -->
+<channel id="Zad.TV.ae">1:0:16:2525:13ef:13e:820000:0:0:0:</channel>
+<!-- ZAD TV -->
+<channel id="Zad.TV.ae">1:0:1:a:9c68:77e:dca0000:0:0:0:</channel>
 <!-- ZAGROS TV HD -->
 <channel id="Zagros.ae">1:0:1:3f1:320:800:ffbaac5a:0:0:0:</channel>
 <!-- Zahra TV -->
 <channel id="Zahra.TV.ae">1:0:1:7fa:11:6e:dca0000:0:0:0:</channel>
 <!-- ZAROK TV HD -->
 <channel id="Zarok.TV.ae">1:0:1:3fd:320:800:dca0000:0:0:0:</channel>
+<!-- ZAROK TV -->
+<channel id="Zarok.TV.ae">1:0:1:c674:7660:42e:1a40000:0:0:0:</channel>
 <!-- ZAYTOONA -->
 <channel id="Zaytoona.ae">1:0:1:4b4:a0f0:396:dca0000:0:0:0:</channel>
 <!-- ZEE AFLAM HD -->
 <channel id="Zee.Aflam.ae">1:0:19:19d5:42:800:dca0000:0:0:0:</channel>
 <!-- Zee Aflam -->
 <channel id="Zee.Aflam.ae">1:0:1:5:9c68:77e:dca0000:0:0:0:</channel>
-<!-- ZEE ALWAN Egypt -->
-<channel id="Zee.Alwan.Egypt.ae">1:0:1:7:9c68:77e:dca0000:0:0:0:</channel>
 <!-- ZEE ALWAN. -->
 <channel id="Zee.Alwan.ae">1:0:1:6:9c68:77e:dca0000:0:0:0:</channel>
-<!-- beIN SPORTS -->
-<channel id="beIN.Sports.HD.ae">1:0:19:83a:c8:77e:dca0000:0:0:0:</channel>
-<!-- beIN SPORTS NEWS -->
-<channel id="beIN.Sports.News.ae">1:0:19:96b:1f4:77e:dca0000:0:0:0:</channel>
-<!-- I Film Arabic -->
-<channel id="iFilm.Arabic.ae">1:0:1:64b:10:800:ffba0000:0:0:0:</channel>
+<!-- ZEE ALWAN Egypt -->
+<channel id="Zee.Alwan.Egypt.ae">1:0:1:7:9c68:77e:dca0000:0:0:0:</channel>
 </channels>
