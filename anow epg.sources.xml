@@ -2,43 +2,43 @@
 <sources>
 <sourcecat sourcecatname="anow channels EPG">
 <source type="gen_xmltv" nocheck="1" channels="all_channels.xml">
-<description>khaled1</description>
+<description>anow</description>
 <url><![CDATA[https://www.bevy.be/bevyfiles/arabia.xml.gz]]></url>
 </source>
 <source type="gen_xmltv" nocheck="1" channels="all_channels.xml">
-<description>khaled2</description>
+<description>anow</description>
 <url><![CDATA[https://iptv-org.github.io/epg/guides/ar/elcinema.com.xml]]></url>
 </source>
 <source type="gen_xmltv" nocheck="1" channels="all_channels.xml">
-<description>khaled3</description>
+<description>anow</description>
 <url><![CDATA[https://iptv-org.github.io/epg/guides/en/osn.com.epg.xml]]></url>
 </source>
 <source type="gen_xmltv" nocheck="1" channels="all_channels.xml">
-<description>khaled4</description>
+<description>anow</description>
 <url><![CDATA[https://raw.githubusercontent.com/MOHAMED19OS/XMLTV/main/jawwytv.xml]]></url>
 </source>
 <source type="gen_xmltv" nocheck="1" channels="all_channels.xml">
-<description>Khaled5</description>
+<description>anow</description>
 <url><![CDATA[https://iptv-org.github.io/epg/guides/en/elcinema.com.xml]]></url>
 </source>
 <source type="gen_xmltv" nocheck="1" channels="all_channels.xml">
-<description>Khaled6</description>
+<description>anow</description>
 <url><![CDATA[https://iptv-org.github.io/epg/guides/en/bein.com.xml]]></url>
 </source>
 <source type="gen_xmltv" nocheck="1" channels="all_channels.xml">
-<description>Khaled7</description>
+<description>anow</description>
 <url><![CDATA[https://raw.githubusercontent.com/MOHAMED19OS/DZ_EPG/main/osnara.xml.xz]]></url>
 </source>
 <source type="gen_xmltv" nocheck="1" channels="all_channels.xml">
-<description>Khaled8</description>
+<description>anow</description>
 <url><![CDATA[https://epgshare01.online/epgshare01/epg_ripper_SA1.xml.gz]]></url>
 </source>
 <source type="gen_xmltv" nocheck="1" channels="all_channels.xml">
-<description>Khaled9</description>
+<description>anow</description>
 <url><![CDATA[https://iptv-org.github.io/epg/guides/ar/tv.blue.ch.xml]]></url>
 </source>
 <source type="gen_xmltv" nocheck="1" channels="all_channels.xml">
-<description>Khaled10</description>
+<description>anow</description>
 <url><![CDATA[https://epgshare01.online/epgshare01/epg_ripper_EG1.xml.gz]]></url>
 </source>
 </sourcecat>
